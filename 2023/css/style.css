@@ -12,11 +12,20 @@ body {
 }
 
 main {
-
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 article {
   margin: 2em;
+}
+
+.affiche {
+  max-height: 80vh;
+}
+
+.title {
+  font-weight: bold;
 }
 
 footer {
