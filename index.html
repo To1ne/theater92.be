@@ -10,14 +10,20 @@
 
     <!-- redirect if possible -->
     <script>
-     var d = new Date();
-     var n = d.getMonth();
-     var y = d.getFullYear();
-     var to = 2023;
-     // redirect when current date is before May
-     if ((y < to) || ((y == to) && (n < 4))) {
-       window.location = to;
+     function redir() {
+       if (window.location.search.includes("noredir")) {
+         return;
+       }
+       var d = new Date();
+       var n = d.getMonth();
+       var y = d.getFullYear();
+       var to = 2023;
+       // redirect when current date is before May
+       if ((y < to) || ((y == to) && (n < 4))) {
+         window.location = to;
+       }
      }
+     redir();
     </script>
   </head>
   <body>
@@ -41,7 +47,7 @@
             <input type="submit" value="Inschrijven" name="subscribe" id="mc-embedded-subscribe" class="button">
           </form>
         </div>
-        <!--End mc_embed_signup-->
+        <!--End Mailchimp Signup Form -->
       </article>
       <article id="past">
         <p>U kan ook altijd de website bezoeken van de afgelopen edities:</p>
