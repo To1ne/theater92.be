@@ -1,0 +1,41 @@
+body, img, main {
+  max-width: 100vw;
+  margin: 0;
+}
+
+
+footer {
+  margin: 3em;
+}
+
+
+
+.facebook {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5em;
+}
+.facebook svg {
+  width: 32px;
+  height: 32px;
+  background: #3A5795;
+  fill: #fff;
+  border: 1px solid transparent;
+          border-radius: 4px; /* future proofing */
+     -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+   -khtml-border-radius: 4px; /* for old Konqueror browsers */
+}
+.facebook svg:hover {
+  fill: #eeeeee;
+  border-color: #ffffff;
+}
+
+#mc_embed_signup{
+}
+/* real people should not fill this in and expect good things - do not
+   remove this or risk form bot signups */
+#mc_embed_signup div {
+  position: absolute;
+  left: -5000px;
+}
