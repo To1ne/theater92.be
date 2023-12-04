@@ -11,13 +11,13 @@
     <!-- redirect if possible -->
     <script>
      function redir() {
-       if (window.location.search.includes("noredir")) {
+       if (window.location.href.includes("noredir")) {
          return;
        }
        var d = new Date();
        var n = d.getMonth();
        var y = d.getFullYear();
-       var to = 2023;
+       var to = 2024;
        // redirect when current date is before May
        if ((y < to) || ((y == to) && (n < 4))) {
          window.location = to;
@@ -42,7 +42,7 @@
         <!-- Begin Mailchimp Signup Form -->
         <div id="mc_embed_signup">
           <form action="https://theater92.us3.list-manage.com/subscribe/post?u=f8e5c19ac10870806fb3232b5&amp;id=743d151fba" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-	    <input type="email" value="" name="EMAIL" class="required email" placeholder="E-mailadres" id="mce-EMAIL">
+            <input type="email" value="" name="EMAIL" class="required email" placeholder="E-mailadres" id="mce-EMAIL">
             <div aria-hidden="true"><input class="" type="text" name="b_f8e5c19ac10870806fb3232b5_743d151fba" tabindex="-1" value=""></div>
             <input type="submit" value="Inschrijven" name="subscribe" id="mc-embedded-subscribe" class="button">
           </form>
@@ -52,17 +52,20 @@
       <article id="past">
         <p>U kan ook altijd de website bezoeken van de afgelopen edities:</p>
         <ul class="previous">
-          <li><a href="2011">2011</a></li><!--
-       --><li>2012</li><!--
-       --><li><a href="2013">2013</a></li><!--
-       --><li><a href="2014">2014</a></li><!--
-       --><li><a href="2015">2015</a></li><!--
-       --><li><a href="2016">2016</a></li><!--
-       --><li><a href="2017">2017</a></li><!--
-       --><li><a href="2018">2018</a></li><!--
-       --><li><a href="2019">2019</a></li><!--
-       --><li><a href="2020">2020</a></li><!--
-       --><li><a href="2023">2023</a></li>
+          <!--
+          --><li><a href="2011">2011</a></li><!--
+          --><li>2012</li><!--
+          --><li><a href="2013">2013</a></li><!--
+          --><li><a href="2014">2014</a></li><!--
+          --><li><a href="2015">2015</a></li><!--
+          --><li><a href="2016">2016</a></li><!--
+          --><li><a href="2017">2017</a></li><!--
+          --><li><a href="2018">2018</a></li><!--
+          --><li><a href="2019">2019</a></li><!--
+          --><li><a href="2020">2020</a></li><!--
+          --><li><a href="2023">2023</a></li><!--
+          --><li><a href="2024">2024</a></li><!--
+          -->
         </ul>
       </article>
       <article class="push"></article>
