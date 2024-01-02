@@ -16,9 +16,13 @@ html {
   color: white;
 }
 
+code {
+  font-size: 1.2em;
+}
+
 body {
   min-height: 100vh;
-  width: 100vw;
+  /* width: 100vw; */
   margin: 0 auto;
 
   background-image: url("../img/bg.png");
@@ -26,6 +30,7 @@ body {
   background-size: 100% auto;
   background-position: 0 0;
   background-color: #8a6847;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
 
   display: flex;
   flex-direction: column;
@@ -105,14 +110,22 @@ main {
   flex-direction: column;
 }
 
-main::before {
-  content: '';
+main div {
   aspect-ratio: 2448 / 864;
 
   background-image: url("../img/sign-top.png");
   background-repeat: no-repeat;
   background-size: 100% auto;
   background-position: 0 0;
+  margin: 0;
+  display: flex;
+  font-size: 3.5vw;
+}
+
+main div em {
+  font-family: serif;
+  margin: 5.5vw 30vw 0 20vw;
+  transform: skew(5deg, 10deg);
 }
 
 main::after {
@@ -152,8 +165,13 @@ blockquote {
 }
 
 footer {
+  padding: 1vw;
   text-align: center;
-  background-color: black;
+  background-color: #2c2117;
+}
+
+footer a {
+  color: #978fcf;
 }
 
 .facebook {
