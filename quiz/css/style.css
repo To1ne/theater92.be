@@ -43,7 +43,7 @@ main figure {
 }
 
 main img {
-  max-width: 100%;
+    width: clamp(220px, 100%, 500px);
 }
 
 .pole {
@@ -64,15 +64,15 @@ main img {
   grid-column: 1 / 1;
   place-self: end start;
 
-  height: 80%;
-  width: 4%;
+  height: 100%;
+  width: clamp(12px, 4vw, 25px);
   z-index: -1;
   margin-left: auto;
-  margin-right: 48%;
+  margin-right: clamp(10px, 64%, 520px);
 }
 
-.pole.full-height::before {
-  height: 100%;
+main.pole::before {
+  margin-top: 3em;
 }
 
 p.announce {
@@ -162,21 +162,11 @@ footer a {
     display: none;
   }
   section {
-    font-size: 2.8vw;
+    font-size: clamp(10px, 2.8vw, 32px);
   }
 }
 
 @media screen and (min-width: 1200px) {
-  section {
-    font-size: 32px;
-  }
-  main img {
-    width: 500px;
-  }
-
-  .pole::before {
-    margin-right: 370px;
-  }
 }
 
 
