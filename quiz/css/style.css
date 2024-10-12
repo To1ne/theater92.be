@@ -118,6 +118,10 @@ aside p {
   margin: 2em;
 }
 
+aside address {
+  margin: 2em 4em;
+}
+
 a.enlist {
   background: #00529c;
   color: white;
