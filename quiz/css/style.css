@@ -32,18 +32,28 @@ body {
 main {
   grid-area: main;
   display: grid;
+  grid-template-rows: min-content;
+}
+
+main article {
+  margin-top: 0;
 }
 
 main div {
-  margin: 20px 0 20px auto;
+  margin: 0 0 auto auto;
 }
 
 main figure {
-  justify-self: end;
+  margin-top: 0;
 }
 
 main img {
-    width: clamp(220px, 100%, 500px);
+  width: clamp(220px, 100%, 500px);
+}
+
+main .announce {
+  font-size: 1.5em;
+  margin-left: clamp(20px, 20%, 9999px);
 }
 
 .pole {
@@ -69,16 +79,6 @@ main img {
   z-index: -1;
   margin-left: auto;
   margin-right: clamp(10px, 64%, 520px);
-}
-
-main.pole::before {
-  margin-top: 3em;
-}
-
-p.announce {
-  font-size: 1.5em;
-  text-align: ;
-  margin-left: 3em;
 }
 
 section {
@@ -111,10 +111,19 @@ aside {
 aside article {
   margin: 3em;
   background: white;
+  border-radius: 5px;
 }
 
 aside p {
   margin: 2em;
+}
+
+a.enlist {
+  background: #00529c;
+  color: white;
+  padding: 0.5em 2em;
+  border-radius: 5px;
+  text-decoration: none;
 }
 
 footer {
