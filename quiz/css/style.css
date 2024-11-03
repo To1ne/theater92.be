@@ -23,6 +23,7 @@ body {
 
   min-height: 100vh;
 
+  background-color: #5da0d4;
   background-image: url("../img/DAF.jpg");
   background-repeat: no-repeat;
   background-size: cover;
@@ -85,9 +86,7 @@ section {
   --line-height: 1.4em;
   border: 3px solid black;
   background-color: #fcf9d8;
-  background-image: repeating-linear-gradient(#dcdabdff, #dcdabdff 1px, transparent 1px, transparent var(--line-height));
-  background-position: 0 calc(var(--line-height) * 0.4);
-  padding: 0.2em 0.5em;
+  padding: 0.2em 0;
   display: inline-block;
   margin-bottom: 20px;
   margin-left: 20px;
@@ -96,6 +95,11 @@ section {
 }
 
 section p {
+  background-image: repeating-linear-gradient(#dcdabdff, #dcdabdff 1px, transparent 1px, transparent var(--line-height));
+  background-position: 0 calc(var(--line-height) * 0.4);
+  background-repeat: no-repeat;
+  padding: 0.1em 0.5em;
+
   text-transform: uppercase;
   color: #cf0e0e;
   font-weight: bold;
