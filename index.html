@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="nl">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Theater '92</title>
     <meta name="description" content="Toneelvereniging Theater 92" />
     <meta name="keywords" content="Theater 92,Toneel,Personeelsvereniging DAF Westerlo" />
@@ -17,9 +18,9 @@
        var d = new Date();
        var n = d.getMonth();
        var y = d.getFullYear();
-       var to = 2024;
-       // redirect when current date is before May
-       if ((y < to) || ((y == to) && (n < 4))) {
+       var to = 2025;
+       // redirect when current date is before April (zero-based)
+       if ((y < to) || ((y == to) && (n < 3))) {
          window.location = to;
        }
      }
@@ -81,6 +82,7 @@
           --><li><a href="2020">2020</a></li><!--
           --><li><a href="2023">2023</a></li><!--
           --><li><a href="2024">2024</a></li><!--
+          --><li><a href="2025">2025</a></li><!--
           -->
         </ul>
       </article>
