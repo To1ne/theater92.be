@@ -88,6 +88,7 @@ section {
   background-color: #fcf9d8;
   padding: 0.2em 0;
   display: inline-block;
+  position: relative;
   margin-bottom: 20px;
   margin-left: 20px;
   white-space: nowrap;
@@ -106,6 +107,27 @@ section p {
   transform: scaleY(1.5);
   line-height: var(--line-height);
   margin: 0;
+}
+
+section.full p {
+  color: #123456;
+}
+
+section.full::after {
+  content: "Volzet";
+  background: #f1eff5;
+
+  text-transform: uppercase;
+  color: #cf0e0e;
+  font-weight: bold;
+  transform: scaleY(1.5) rotate(-5deg);
+  line-height: var(--line-height);
+  font-size: 2em;
+  padding: 0 0.2em;
+
+  position: absolute;
+  top: 20%;
+  left: 20%;
 }
 
 aside {
@@ -132,6 +154,16 @@ a.enlist {
   padding: 0.5em 2em;
   border-radius: 5px;
   text-decoration: none;
+}
+
+a.full {
+  background: #ccccee;
+  cursor: not-allowed;
+}
+
+span.full {
+  color: #cc3366;
+  font-weight: bold;
 }
 
 footer {
