@@ -109,11 +109,23 @@ section p {
   margin: 0;
 }
 
-section.full p {
+.full .enlist a {
+  background: #ccccee;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.full .enlist::after {
+  content: "Volzet!";
+  color: #cc3366;
+  font-weight: bold;
+}
+
+.full section.sign p {
   color: #123456;
 }
 
-section.full::after {
+.full section.sign::after {
   content: "Volzet";
   background: #f1eff5;
 
@@ -124,6 +136,7 @@ section.full::after {
   line-height: var(--line-height);
   font-size: 2em;
   padding: 0 0.2em;
+  box-shadow: 2px 2px 3px #234a, 0 0 5px #2345;
 
   position: absolute;
   top: 20%;
@@ -148,22 +161,12 @@ aside address {
   margin: 2em 4em;
 }
 
-a.enlist {
+.enlist a {
   background: #00529c;
   color: white;
   padding: 0.5em 2em;
   border-radius: 5px;
   text-decoration: none;
-}
-
-a.full {
-  background: #ccccee;
-  cursor: not-allowed;
-}
-
-span.full {
-  color: #cc3366;
-  font-weight: bold;
 }
 
 footer {
