@@ -1,0 +1,117 @@
+:root {
+  --bg-color: #fee7a6;
+
+  --light-color1: #d8cfc6;
+  --light-color2: #e9ddaf;
+
+  --dark-color1: #004447;
+
+  --logo-size: clamp(150px, 30vw, 200px);
+}
+
+html {
+  box-sizing: border-box;
+  background: var(--bg-color);
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  color: var(--dark-color1);
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  max-width: 800px;
+  margin: 10px;
+}
+
+heading {
+  background: url("../img/illustration.png") no-repeat;
+  background-size: cover;
+  aspect-ratio: 960 / 1202;
+  display: block;
+  text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6,
+.upper {
+  text-transform: uppercase;
+}
+
+.bloat h2,
+.bloat p,
+.bloat li {
+  font-size: 2vw;
+  font-weight: bold;
+}
+
+heading h2,
+heading h3 {
+  font-size: clamp(10px, 5vw, 40px);
+  margin: 0;
+}
+
+heading h1 {
+  font-size: clamp(20px, 12vw, 100px);
+  color: #fff;
+  line-height: 0.8em;
+  margin: 10px;
+}
+heading h1 span {
+  font-size: 0.7em;
+}
+
+.box {
+  display: flex;
+  flex-direction: row;
+}
+.box * {
+  list-style-type: none;
+  margin: 10px;
+  padding: 0;
+}
+.box li, .box time {
+  margin: 0;
+}
+
+footer {
+  background: var(--dark-color1);
+  color: var(--light-color1);
+  padding: 1em;
+}
+footer a,
+footer a:visited {
+  color: var(--light-color1);
+  text-decoration: underline;
+}
+
+.facebook {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.5em;
+}
+.facebook svg {
+  width: 32px;
+  height: 32px;
+  background: #3A5795;
+  fill: #fff;
+  border: 1px solid transparent;
+          border-radius: 4px; /* future proofing */
+     -moz-border-radius: 4px;
+  -webkit-border-radius: 4px;
+   -khtml-border-radius: 4px; /* for old Konqueror browsers */
+}
+.facebook svg:hover {
+  fill: #eeeeee;
+  border-color: #ffffff;
+}
+
+#mc_embed_signup{
+}
+/* real people should not fill this in and expect good things - do not
+   remove this or risk form bot signups */
+#mc_embed_signup div {
+  position: absolute;
+  left: -5000px;
+}
