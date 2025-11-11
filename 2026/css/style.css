@@ -24,6 +24,7 @@ html {
 body {
   max-width: 800px;
   margin: 10px;
+  margin-bottom: 0;
 }
 
 heading {
@@ -34,17 +35,39 @@ heading {
   text-align: center;
 }
 
+heading h4 {
+  background: url("../img/logo.png") no-repeat;
+  background-size: cover;
+  display: block;
+  width: 20%;
+  aspect-ratio: 202 / 156;
+  margin-left:2%;
+}
+
 h1, h2, h3, h4, h5, h6,
-.upper {
+.caps {
   text-transform: uppercase;
 }
 
-.bloat h2,
-.bloat p,
-.bloat li {
-  font-size: 2vw;
+section h2,
+section p,
+section li {
+  font-size: clamp(10px, 2vw, 22px);
   font-weight: bold;
 }
+.bloat {
+  display: flex;
+  flex-direction: row;
+}
+.bloat * {
+  list-style-type: none;
+  margin: 10px;
+  padding: 0;
+}
+.bloat li, .bloat time {
+  margin: 0;
+}
+
 
 heading h2,
 heading h3 {
@@ -62,17 +85,13 @@ heading h1 span {
   font-size: 0.7em;
 }
 
-.box {
-  display: flex;
-  flex-direction: row;
+.bloat blockquote,
+.bloat address {
+  margin: 0
 }
-.box * {
-  list-style-type: none;
-  margin: 10px;
-  padding: 0;
-}
-.box li, .box time {
-  margin: 0;
+blockquote p {
+  font-style: italic;
+  font-weight: normal;
 }
 
 footer {
