@@ -13,7 +13,6 @@ html {
   box-sizing: border-box;
   background: var(--bg-color);
   font-family: sans-serif;
-  display: flex;
   justify-content: center;
   color: var(--dark-color1);
 }
@@ -22,8 +21,9 @@ html {
 }
 
 body {
-  max-width: 800px;
-  margin: 10px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding:10px;
   margin-bottom: 0;
 }
 
@@ -69,9 +69,28 @@ section li {
 }
 
 
-heading h2,
-heading h3 {
+heading h2 {
   font-size: clamp(10px, 5vw, 40px);
+  margin: 0;
+}
+
+.flex {
+  display: flex;
+}
+.flex h3 {
+  flex-grow: 1;
+  margin: 0 20px;
+}
+.flex :first-child {
+  text-align: left;
+}
+.flex :last-child {
+  text-align: right;
+}
+
+
+heading h3 {
+  font-size: clamp(10px, 3.5vw, 28px);
   margin: 0;
 }
 
