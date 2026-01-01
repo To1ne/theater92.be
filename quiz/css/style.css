@@ -111,6 +111,7 @@ section p {
 
 .full .enlist a {
   background: #ccccee;
+  pointer-events: none;
   cursor: not-allowed;
   text-decoration: line-through;
 }
