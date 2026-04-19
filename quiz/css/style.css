@@ -24,7 +24,7 @@ body {
   min-height: 100vh;
 
   background-color: #5da0d4;
-  background-image: url("../img/DAF.jpg");
+  background-image: url("../img/DAF-small.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   backdrop-filter: blur(5px);
